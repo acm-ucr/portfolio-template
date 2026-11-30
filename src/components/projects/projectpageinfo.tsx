@@ -1,8 +1,8 @@
 function ProjectPage() {
   return (
     <div>
-      <div className="flex flex-col items-center justify-self-center bg-white p-8 text-left w-2/3">
-        <h1 className="pb-3 text-2xl font-bold text-project-white">
+      <div className="flex w-2/3 flex-col items-center justify-self-center bg-white p-8 text-left">
+        <h1 className="text-project-white pb-3 text-2xl font-bold">
           I'm an expert in creating unique environments and immersive micro
           environments that give your space a special touch
         </h1>

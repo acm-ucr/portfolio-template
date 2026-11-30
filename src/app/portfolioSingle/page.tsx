@@ -1,9 +1,7 @@
-import ProjectPageInfo from "@/components/projects/projectpageinfo"
+import ProjectPageInfo from "@/components/projects/projectpageinfo";
 
 const ProjectPage = () => {
-    return (
-        <ProjectPageInfo />
-    );
-}
+  return <ProjectPageInfo />;
+};
 
 export default ProjectPage;
