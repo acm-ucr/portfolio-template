@@ -16,6 +16,7 @@ const Home = () => {
       <ProjectsHeader {...exampleProject} />
       <ContactHeader />
       <AboutUs />
+      <ClientsCard />
     </div>
   );
 };
