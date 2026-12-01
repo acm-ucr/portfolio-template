@@ -1,5 +1,6 @@
 import ContactHeader from "@/components/contact/ContactHeader";
 import AboutUs from "@/components/about/AboutUs";
+import ClientsCard from "@/components/home/clientscard";
 import ProjectsHeader from "@/components/home/ProjectsHeader";
 
 const exampleProject = {
