@@ -1,14 +1,23 @@
-import Example from "@/components/home/example";
-import ServicesAndSkills from "@/components/home/servicesandskills";
-import ProjectPage from "@/components/projects/projectpageinfo";
+import ContactHeader from "@/components/contact/ContactHeader";
+import AboutUs from "@/components/about/AboutUs";
+import ClientsCard from "@/components/home/clientscard";
+import ProjectsHeader from "@/components/home/ProjectsHeader";
+
+const exampleProject = {
+  description: "Explore some of my recent projects",
+  client: "Nayzak",
+  role: "Frontend Developer",
+  date: "Nov 2026",
+  preview: "https://example.com",
+};
 
 const Home = () => {
   return (
     <div>
-      <Example text1="Some" text2="Props" text3="Here" />
-      <ServicesAndSkills />
-      <ProjectPage />
-      <div className="flex h-screen w-screen items-center justify-center"></div>
+      <ProjectsHeader {...exampleProject} />
+      <ContactHeader />
+      <AboutUs />
+      <ClientsCard />
     </div>
   );
 };
