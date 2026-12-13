@@ -1,3 +1,5 @@
+import styles from "./ProjectsHeader.module.css";
+
 type ProjectHeaderProps = {
   description: string;
   client: string;
@@ -14,7 +16,9 @@ const ProjectsHeader = ({
   preview,
 }: ProjectHeaderProps) => {
   return (
-    <div className="bg-charcoal flex h-full w-full flex-col gap-y-8 p-6 md:p-20">
+    <div
+      className={`${styles.entrance} bg-charcoal flex h-full w-full flex-col gap-y-8 p-6 md:p-20`}
+    >
       <h1 className="font-inter text-cream text-5xl leading-[104px] font-semibold tracking-[-4.5px] md:text-[98px]">
         Projects
       </h1>
