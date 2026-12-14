@@ -1,7 +1,35 @@
 # Portfolio Website Template
 
 # How to use the Template
-1. First click the use this template button and clone the repo
+1. First click the use this template button and create a new repo.
+    a. Click on the use this template button.
+![alt text](<readme_assets/Screenshot From 2026-12-04 11-55-58.png>)
+    b. On the "Create New Repository" page give your repo a name and make sure it is public.
+2. Once you have your new repository create a new branch named main.
+   a. Click on the dev branch dropdown![branch dropdown](readme_assets/image.png)
+   b. Click on View all branches
+   c. On the "Branches" page click on new branch
+   d. Name the new branch main and make sure that the source is dev
+   ![alt text](readme_assets/image-1.png)
+3. Next Navigate to the Github Pages settings for the Repo.
+   a. Click on Repo Settings in the navigation bar
+   ![alt text](<readme_assets/Screenshot From 2026-12-04 12-04-59.png>)
+   b. Click on Github Pages in the Repo settings sidebar
+   ![alt text](<readme_assets/Screenshot From 2026-12-04 12-15-44.png>)
+4. Once on the Github Pages settings change the source from deploy from branch to Github Actions.
+    a. Click on the deploy from a branch dorpdown
+    b. Click on Github Actions in the dropdown menu
+5. Navigate to the Environments settings and add the main branch to the github-pages protection rule.
+   a. Click on Environments in the settings sidebar
+   b. Once on the Environments page click on the github-pages protection rule
+   c. Scroll down to the "Deployment branches and tags" section.
+   d. Click on "Add deployment branch or tag rule"
+   e. Make sure that the ref type is a branch and make the name pattern `main`.
+6. Next navigate to the Github Actions page and run the Deploy Next.js site to Pages from the main branch. 
+   a. Click on the Actions button in the navigation bar.
+   b. In the workflows sidebar click on the Deploy Next.js site to Pages button
+   c. Click Run workdown after selecting the main branch.
+7. Now your site will deploy any changes that are made to the main branch. 
 
 ![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/typescript-%23407ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
