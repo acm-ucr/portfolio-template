@@ -4,19 +4,19 @@
 
 1. First click the use this template button and create a new repo.
    1. Click on the use this template button.
-   ![alt text](<readme_assets/Screenshot From 2026-12-04 11-55-58.png>)
+      ![alt text](<readme_assets/Screenshot From 2026-12-04 11-55-58.png>)
    2. On the "Create New Repository" page give your repo a name and make sure it is public.
 2. Once you have your new repository create a new branch named main.
    1. Click on the dev branch dropdown![branch dropdown](readme_assets/image.png)
    2. Click on View all branches
    3. On the "Branches" page click on new branch
    4. Name the new branch main and make sure that the source is dev
-   ![alt text](readme_assets/image-1.png)
+      ![alt text](readme_assets/image-1.png)
 3. Next Navigate to the Github Pages settings for the Repo.
    1. Click on Repo Settings in the navigation bar
-   ![alt text](<readme_assets/Screenshot From 2026-12-04 12-04-59.png>)
+      ![alt text](<readme_assets/Screenshot From 2026-12-04 12-04-59.png>)
    2. Click on Github Pages in the Repo settings sidebar
-   ![alt text](<readme_assets/Screenshot From 2026-12-04 12-15-44.png>)
+      ![alt text](<readme_assets/Screenshot From 2026-12-04 12-15-44.png>)
 4. Once on the Github Pages settings change the source from deploy from branch to Github Actions.
    1. Click on the "deploy from a branch" dorpdown
    2. Click on Github Actions in the dropdown menu
